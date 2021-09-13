@@ -161,32 +161,47 @@ These are lines of code that tell the player about the video. They have a defaul
 
 ### `speed`
 This variable changes how many milliseconds are waited before moving on to the next frame.
+
 `Can be changed between frames`: `yes`
+
 `Valid values`: `any number`
+
 `Must be supported`: `yes`
 
 ### `height`
 This variable changes how many lines high a frame is.
+
 `Can be changed between frames`: `no`
+
 `Valid values`: `any number above 0, but we recommend keeping it small`
+
 `Must be supported`: `yes`
 
 ### `width`
 This variable changes how many characters are in each line. A line can be below this, but **NOT ABOVE IT!** This variable is mostly so that players can get screen sizes right.
+
 `Can be changed between frames`: `no`
+
 `Valid values`: `Any number above 0, you should set this to the highest width your video uses`
+
 `Must be supported`: `yes`
 
 ### `fg`
 This variable changes the text color of your video.
+
 `Can be changed between frames`: `yes, but may not be supported`
+
 `Valid values`: `One of the following values: 'red', 'orange', 'yellow', 'green', 'purple'`
+
 `Must be supported`: `no`
 
 ### `bg`
 This variable changes the background color of your video.
+
 `Can be changed between frames`: `yes, but may not be supported`
+
 `Valid values`: `One of the following values: 'red', 'orange', 'yellow', 'green', 'purple'`
+
 `Must be supported`: `no`
 
 ## What all these specs mean
