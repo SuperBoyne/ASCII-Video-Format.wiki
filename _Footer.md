@@ -1,2 +1,2 @@
 ### ASCII Video Format
-### By Boyne
+By Boyne
